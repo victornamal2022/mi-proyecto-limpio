@@ -1,0 +1,185 @@
+/* Colores base y reseteo */
+:root {
+    --primary-color: #2c3e50; /* Azul oscuro elegante */
+    --accent-color: #d35400; /* Naranja/Óxido para botones */
+    --bg-light: #f9fafb;
+    --text-color: #333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Navegación */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo strong {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+}
+
+.btn-login {
+    color: var(--accent-color) !important;
+    border: 1px solid var(--accent-color);
+    padding: 8px 18px;
+    border-radius: 4px;
+}
+
+/* Hero Section */
+.hero {
+    height: 70vh;
+    background-color: var(--bg-light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+}
+
+.btn-primary {
+    background-color: var(--accent-color);
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #ba4a00;
+}
+
+/* Misión y Visión */
+.mission-vision {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 20px;
+    background-color: #fff;
+}
+
+.box {
+    background-color: var(--bg-light);
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.box h3 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+/* Sobre Mí */
+.about {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.about h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.stat-item h4 {
+    font-size: 2rem;
+    color: var(--accent-color);
+}
+
+/* Clientes */
+.clients {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.clients h2 {
+    color: var(--primary-color);
+    margin-bottom: 40px;
+}
+
+.client-logos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.logo-placeholder {
+    width: 150px;
+    height: 80px;
+    background-color: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    font-weight: bold;
+    border-radius: 4px;
+}
